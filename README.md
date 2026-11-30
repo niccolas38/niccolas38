@@ -64,4 +64,4 @@
 * **Email:** `nicolasvr24137@gmail.com`
 * **Phone:** `+57 313 248 7208`
 * **LinkedIn:** [nicolas-felipe-victoria-rodriguez](https://www.linkedin.com/in/nicolas-felipe-victoria-rodriguez)
-* **GitHub:** [@Nicolas24137157](https://github.com/Nicolas24137157)
+* **GitHub:** [@niccolas38](https://github.com/niccolas38)
