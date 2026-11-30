@@ -47,7 +47,7 @@
   * Logged, documented, and tracked incidents in **Change** alongside development teams.
   * Executed flight simulator testing to identify and document anomalies.
   * Implemented bug fixes in **ADA** and managed version control with **ClearCase**, **Linux**, and **VS Code**.
-* **PENCILZ** *(Canada)* — **Shopify Frontend Software Developer** *(May 2024 – Sep 2024)*
+* **PENCILZ** *(Canadá)* — **Shopify Frontend Software Developer** *(May 2024 – Sep 2024)*
   * Managed tasks and sprint tracking with **JIRA** and version control via **GitHub**.
   * Built custom **Shopify** features and resolved UI issues using **HTML5**, **CSS**, **JavaScript**, and **Liquid**.
 * **SOPHOS SOLUTIONS** *(USA / Colombia)* — **Knowledge Area Manager** *(Mar 2023 – Sep 2023)*
