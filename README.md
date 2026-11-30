@@ -2,7 +2,7 @@
 
 # Hi 👋 My name is Nicolás Victoria
 
-### Systems Engineer · Developer · QA & Technical Documentation
+### Systems Engineer · Developer · QA & Analyst (Technical Documentation)
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nicolas-felipe-victoria-rodriguez)
 [![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Nicolas24137157)
